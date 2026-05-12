@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.node.visited {
+  background-color: #60a5fa; 
+  transition: background-color 0.2s ease;
+}
+
+.node.path {
+  background-color: #FFA726; 
+  transition: background-color 0.2s ease;
+}
